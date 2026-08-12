@@ -1,0 +1,17 @@
+{
+  "report": {
+    "format": "ares-json-report",
+    "version": 1
+  },
+  "session_id": {{ session_id | tojson }},
+  "target": {{ target | tojson }},
+  "started_at": {{ started_at | tojson }},
+  "finished_at": {{ finished_at | tojson }},
+  "duration": {{ duration | default(0.0) }},
+  "stages": {{ stages | tojson }},
+  "findings": {{ findings | tojson }},
+  "summary": {{ summary | tojson }},
+  "errors": {{ errors | default([]) | tojson }},
+  "severity_counts": {{ severity_counts | default({}) | tojson }}
+}
+
